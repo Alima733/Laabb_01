@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery Toggle</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    .highlight {
+      background: yellow;
+    }
+  </style>
+</head>
+<body>
+
+<button id="btn">Toggle Highlight</button>
+<p id="text">Бұл jQuery мысалы</p>
+
+<script>
+  $("#btn").click(function () {
+    $("#text").toggleClass("highlight");
+  });
+</script>
+
+</body>
+</html>
